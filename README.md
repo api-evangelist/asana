@@ -72,16 +72,14 @@ Asana is a web and mobile application designed to help teams organize, track, an
 
 Everything profiled for Asana is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/asana/](https://apis.io/providers/asana/)** — or go straight to one of the APIs or properties below.
 
-### APIs (44)
+### APIs (40)
 
-- [Asana Allocations  API](https://apis.io/apis/asana/asana-allocations-api/) — The Asana Allocations API is a tool that allows users to manage and allocate resources within their Asana project management system. With this API, users…
 - [Asana Attachments  API](https://apis.io/apis/asana/asana-attachments-api/) — The Asana Attachments API allows developers to interact with and manage file attachments within the Asana project management platform. This API enables…
 - [Asana Custom Fields  API](https://apis.io/apis/asana/asana-custom-fields-api/) — The Asana Custom Fields API allows developers to create and manage custom fields within Asana, a popular project management tool. With this API, users can…
 - [Asana Events  API](https://apis.io/apis/asana/asana-events-api/) — The Asana Events API is a tool that allows users to track and interact with events happening within their Asana workspace. Through this API, users can…
 - [Asana Goal Relationships  API](https://apis.io/apis/asana/asana-goal-relationships-api/) — The Asana Goal Relationships API allows users to create and manage relationships between different goals within their Asana workspace. This API enables…
 - [Asana Goals  API](https://apis.io/apis/asana/asana-goals-api/) — The Asana Goals API is a powerful tool that allows developers to programmatically interact with and manipulate goals within the Asana platform. By utilizing…
 - [Asana Jobs  API](https://apis.io/apis/asana/asana-jobs-api/) — Asana Jobs API is an application programming interface that allows developers to access and interact with job-related data and functionality within the…
-- [Asana Memberships  API](https://apis.io/apis/asana/asana-memberships-api/) — The Asana Memberships API is a tool that allows developers to integrate Asana's membership features into their own applications. This API allows users to…
 - [Asana Organization Exports  API](https://apis.io/apis/asana/asana-organization-exports-api/) — The Asana Organization Exports API is a tool that allows users to extract and download data from their Asana organization for external use. This API enables…
 - [Asana Portfolios  API](https://apis.io/apis/asana/asana-portfolios-api/) — Asana Portfolios API allows developers to access and manage portfolios in the Asana platform programmatically. With this API, users can create, update, and…
 - [Asana Project Templates  API](https://apis.io/apis/asana/asana-project-templates-api/) — The Asana Project Templates API is a tool that allows users to access and utilize pre-designed project templates within the Asana platform. With this API,…
@@ -89,11 +87,9 @@ Everything profiled for Asana is published on APIs.io rather than in this reposi
 - [Asana Sections  API](https://apis.io/apis/asana/asana-sections-api/) — The Asana Sections API provides developers with the ability to programmatically interact with and manage sections within Asana projects. This API allows…
 - [Asana Status Updates  API](https://apis.io/apis/asana/asana-status-updates-api/) — The Asana Status Updates API allows users to retrieve and update the status of tasks and projects within the Asana platform. This API enables developers to…
 - [Asana Tags  API](https://apis.io/apis/asana/asana-tags-api/) — The Asana Tags API allows developers to programmatically create, read, update, and delete tags within the Asana project management tool. Tags are…
-- [Asana Task Templates  API](https://apis.io/apis/asana/asana-task-templates-api/) — The Asana Task Templates API allows users to create, manage, and customize task templates within the Asana platform. This API enables developers to…
 - [Asana Tasks  API](https://apis.io/apis/asana/asana-tasks-api/) — The Asana Tasks API is a powerful tool that allows developers to programmatically manage tasks and projects within the Asana platform. With this API, users…
 - [Asana Teams  API](https://apis.io/apis/asana/asana-teams-api/) — Asana Teams API is a powerful tool that allows users to automate and streamline their team's workflow within the Asana platform. By utilizing this API,…
 - [Asana Time Periods  API](https://apis.io/apis/asana/asana-time-periods-api/) — The Asana Time Periods API is a tool that allows users to access and manage time periods within the Asana project management platform. This API enables…
-- [Asana Time Tracking Entries  API](https://apis.io/apis/asana/asana-time-tracking-entries-api/) — The Asana Time Tracking Entries API is a tool that allows users to record and track time spent on tasks and projects within the Asana platform. This API…
 - [Asana User Task Lists  API](https://apis.io/apis/asana/asana-user-task-lists-api/) — Asana User Task Lists API is a tool that allows users to create, update, and manage task lists within the Asana platform. By using this API, users can…
 - [Asana Users  API](https://apis.io/apis/asana/asana-users-api/) — Asana Users API allows developers to interact with user data within the Asana project management platform. This API enables users to retrieve information…
 - [Asana Webhooks  API](https://apis.io/apis/asana/asana-webhooks-api/) — Asana Webhooks API allows developers to receive real-time updates about changes and events happening within Asana. By setting up webhooks, users can…
@@ -162,12 +158,6 @@ Individual events and webhooks the provider emits.
 
 - [/webhooks/events](https://apis.io/channels/asana/webhooks-events/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/asana/](https://apis.io/graphqls/asana/asana-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -180,36 +170,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Asana Agentic Access](https://apis.io/agentic-access/asana/asana-agentic-access/)
 
-#### JSON Schema (203)
+#### JSON Schema (276)
 
 The data models the API reads and writes.
 
+- [AddCustomFieldSettingRequest](https://apis.io/schemas/asana/asana-add-custom-field-setting-request/)
 - [AddCustomFieldSettingRequest](https://apis.io/schemas/asana/asana-addcustomfieldsettingrequest/)
 - [AddFollowersRequest](https://apis.io/schemas/asana/asana-addfollowersrequest/)
 - [AddMembersRequest](https://apis.io/schemas/asana/asana-addmembersrequest/)
 - [AllocationBase](https://apis.io/schemas/asana/asana-allocationbase/)
 - [AllocationRequest](https://apis.io/schemas/asana/asana-allocationrequest/)
 - [AllocationResponse](https://apis.io/schemas/asana/asana-allocationresponse/)
+- [AsanaNamedResource](https://apis.io/schemas/asana/asana-asana-named-resource/)
 - [AsanaNamedResource](https://apis.io/schemas/asana/asana-asananamedresource/)
 - [AsanaResource](https://apis.io/schemas/asana/asana-asanaresource/)
+- [AttachmentCompact](https://apis.io/schemas/asana/asana-attachment-compact/)
+- [AttachmentRequest](https://apis.io/schemas/asana/asana-attachment-request/)
+- [AttachmentResponse](https://apis.io/schemas/asana/asana-attachment-response/)
 - [AttachmentBase](https://apis.io/schemas/asana/asana-attachmentbase/)
 - [AttachmentCompact](https://apis.io/schemas/asana/asana-attachmentcompact/)
 - [AttachmentRequest](https://apis.io/schemas/asana/asana-attachmentrequest/)
 - [AttachmentResponse](https://apis.io/schemas/asana/asana-attachmentresponse/)
+- [AuditLogEvent](https://apis.io/schemas/asana/asana-audit-log-event/)
 - [AuditLogEvent](https://apis.io/schemas/asana/asana-auditlogevent/)
 - [AuditLogEventActor](https://apis.io/schemas/asana/asana-auditlogeventactor/)
 - [AuditLogEventContext](https://apis.io/schemas/asana/asana-auditlogeventcontext/)
 - [AuditLogEventDetails](https://apis.io/schemas/asana/asana-auditlogeventdetails/)
 - [AuditLogEventResource](https://apis.io/schemas/asana/asana-auditlogeventresource/)
-- [BatchRequest](https://apis.io/schemas/asana/asana-batchrequest/)
-- [BatchRequestAction](https://apis.io/schemas/asana/asana-batchrequestaction/)
-- [BatchResponse](https://apis.io/schemas/asana/asana-batchresponse/)
-- [CreateMembershipRequest](https://apis.io/schemas/asana/asana-createmembershiprequest/)
-- [CreateTimeTrackingEntryRequest](https://apis.io/schemas/asana/asana-createtimetrackingentryrequest/)
-- [CustomFieldBase](https://apis.io/schemas/asana/asana-customfieldbase/)
-- [CustomFieldCompact](https://apis.io/schemas/asana/asana-customfieldcompact/)
-- [CustomFieldRequest](https://apis.io/schemas/asana/asana-customfieldrequest/)
-- …and 178 more published on APIs.io
+- [BatchRequest](https://apis.io/schemas/asana/asana-batch-request/)
+- [BatchResponse](https://apis.io/schemas/asana/asana-batch-response/)
+- …and 251 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -291,12 +281,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Asana Task Templates Api Phrasing Overlay](https://apis.io/overlays/asana/asana-task-templates-api-phrasing-overlay/)
 - …and 11 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Asana — asyncapi rules](https://apis.io/rules/asana/asana-asyncapi-spectral-rules/)
 - [Asana — jsonschema rules](https://apis.io/rules/asana/asana-jsonschema-spectral-rules/)
+- [Asana API Rules](https://apis.io/rules/asana/asana-rules/)
 
 #### Security (4)
 
@@ -313,11 +304,12 @@ The permissions the API asks for.
 
 - [Asana Scopes](https://apis.io/scopes/asana/asana-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Asana Plans Pricing](https://apis.io/plans/asana/asana-plans-pricing/)
+- [Asana Price Estimates](https://apis.io/plans/asana/asana-price-estimates/)
 
 #### Rate limits (1)
 
@@ -343,6 +335,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://developers.asana.com/docs/change-log)
 - [Blog](https://developers.asana.com/docs/inside-asana)
 - [Security](https://asana.com/trust)
+- [Compliance](https://trustcenter.asana.com/)
 - [Terms of service](https://developers.asana.com/docs/terms)
 - [Privacy policy](https://developers.asana.com/docs/privacy-statement)
 - [GitHub](https://github.com/Asana)
