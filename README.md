@@ -330,6 +330,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://asana.com)
 - [Documentation](https://developers.asana.com/docs/ac-api-reference)
 - [Getting started](https://developers.asana.com/docs/quick-start)
+- [API reference](https://developers.asana.com/reference/ac-api-reference)
 - [Pricing](https://asana.com/pricing)
 - [Support](https://asana.com/support)
 - [Changelog](https://developers.asana.com/docs/change-log)
@@ -343,18 +344,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 67.8** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 72.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 77.9 |
+| Contract quality | 80.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 71.1 |
+| Operational transparency | 73.8 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 60.5 |
+| Access clarity | 78.7 |
 
-**Agent readiness 53.7** — agent-ready (gated down from agent-native)
+**Agent readiness 55.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -364,10 +365,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -379,6 +380,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
